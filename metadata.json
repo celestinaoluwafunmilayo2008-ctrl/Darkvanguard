@@ -1,0 +1,6 @@
+{
+  "name": "DarkVanguard - Tactical Shooter",
+  "description": "Next-generation tactical shooter command hub featuring global tournament brackets, gunsmith loadouts, live ops events, networking telemetry, and interactive combat operations inspired by CODM and Free Fire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
